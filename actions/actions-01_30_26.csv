@@ -1,0 +1,14 @@
+Action,Category,Tag,Start Date,End Date,Duration (min),Expected (min),Note
+ldl,ldl,l,2026-01-30T07:25:01.631Z,2026-01-30T09:35:30.890Z,130,69,
+colazione,cibo,u,2026-01-30T09:35:30.893Z,2026-01-30T10:03:59.175Z,28,35,
+ldl,ldl,l,2026-01-30T10:03:59.177Z,2026-01-30T10:47:17.131Z,43,60,
+fillinggaps,other-tasks,o,2026-01-30T10:47:17.133Z,2026-01-30T11:07:52.279Z,20,4,indian
+ldl,ldl,l,2026-01-30T11:07:52.281Z,2026-01-30T12:23:52.887Z,76,60,
+mangio,cibo,u,2026-01-30T12:23:52.889Z,2026-01-30T13:17:54.805Z,54,20,15mincibo, poi ldl
+ ldl,ldl,l,2026-01-30T13:17:54.807Z,2026-01-30T14:32:25.965Z,74,45,
+altro,todos,o,2026-01-30T14:32:25.966Z,2026-01-30T16:47:38.207Z,135,60,sistemato tracker, piani capelli, denti, ecc
+tiramatto,tiramatto,o,2026-01-30T16:47:38.209Z,2026-01-30T18:25:50.279Z,98,90,
+ldl,ldl,l,2026-01-30T18:25:50.282Z,2026-01-30T18:26:45.482Z,0,15,
+fillinggaps,other-tasks,o,2026-01-30T18:26:45.494Z,2026-01-30T18:29:02.193Z,2,4,
+mangio,cibo,u,2026-01-30T18:29:02.195Z,2026-01-30T19:19:57.283Z,50,30,
+fillinggaps,other-tasks,o,2026-01-30T19:19:57.285Z,2026-01-30T19:24:22.732Z,4,4,

@@ -1,0 +1,8 @@
+Action,Category,Tag,Start Date,End Date,Duration (min),Expected (min),Note
+bonus,ldl,l,2026-01-27T08:53:35.238Z,2026-01-27T12:50:50.734Z,237,60,mangiato 15min
+palestra,palestra,p,2026-01-27T12:50:50.736Z,2026-01-27T17:37:48.642Z,286,200,72 non ancora andato
+bonus,ldl,l,2026-01-27T17:37:48.644Z,2026-01-27T18:12:11.714Z,34,60,
+fillinggaps,other-tasks,o,2026-01-27T18:12:11.716Z,2026-01-27T18:15:55.422Z,3,4,
+fattura,todos,o,2026-01-27T18:15:55.424Z,2026-01-27T19:00:55.165Z,44,45,
+cena,cibo,u,2026-01-27T19:00:55.166Z,2026-01-27T19:42:53.407Z,41,30,
+fillinggaps,other-tasks,o,2026-01-27T19:42:53.409Z,2026-01-27T19:42:55.630Z,0,4,

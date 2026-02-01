@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Analyser Mega</title>
+    <link rel="icon" href="../static/favicon.ico" />
+    <link rel="stylesheet" href="../static/css/style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>TASKS</h1>
+      <div id="rangeButtons" class="btn-group">
+        <a href="/?range=week" class="btn btn--primary {{ 'active' if selected_range == 'week' else '' }}">Ultima settimana</a>
+        <a href="/?range=month" class="btn btn--primary {{ 'active' if selected_range == 'month' else '' }}">Ultimo mese</a>
+        <a href="/?range=all" class="btn btn--primary {{ 'active' if selected_range == 'all' else '' }}">Sempre</a>
+      </div>
+      
+      <div id="tagButtons" class="pill-group">
+        {% for key, value in durations.items() %}
+        <a class="pill" style="background-color: {{ value['color'] }};" href="/tasks/{{ key | lower }}?range={{ selected_range }}">{{ key }}</a>
+        {% endfor %}
+      </div>
+      
+      <img src="data:image/png;base64,{{ chart_image }}" alt="Doughnut Chart" />
+      <img src="data:image/png;base64,{{ date_chart }}" alt="Data Chart" />
+    </main>
+  </body>
+</html>

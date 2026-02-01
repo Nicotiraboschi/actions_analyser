@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{id.capitalize()}}</title>
+    <link rel="stylesheet" href="../static/css/style.css" />
+  </head>
+  <body>
+    <div style="display:flex; align-items:center; gap:16px; margin-bottom:12px;">
+      <h1 style="margin:0;">{{id.capitalize()}}</h1>
+      <!-- Back to home preserving selected range -->
+        <a href="/{{''}}?range={{ selected_range }}" class="btn btn--ghost">← Home</a>
+    </div>
+
+    <!-- Range selector: Week / Month / All -->
+    <div style="display:flex; gap:8px; margin:8px 0 16px 0;">
+      {% set r = selected_range or 'week' %}
+        <div class="btn-group">
+          <a href="/tasks/{{ id }}?range=week" class="btn btn--primary {{ 'active' if r=='week' else '' }}">Ultima settimana</a>
+          <a href="/tasks/{{ id }}?range=month" class="btn btn--primary {{ 'active' if r=='month' else '' }}">Ultimo mese</a>
+          <a href="/tasks/{{ id }}?range=all" class="btn btn--primary {{ 'active' if r=='all' else '' }}">Sempre</a>
+        </div>
+    </div>
+
+    <!-- Progress: total vs expected -->
+    <div style="text-align:left; margin: 8px 0 16px 0;">
+      <div style="margin-bottom:6px; font-weight:bold;">Progress: {{ total_minutes }} / {{ total_expected }} min</div>
+      <div class="progress">
+        {% set bar = (total_minutes / total_expected * 100) if total_expected > 0 else 0 %}
+        <div class="progress-bar" style="width: {{ (bar if bar <= 100 else 100)|round(0) }}%;"></div>
+      </div>
+    </div>
+
+    <!-- Per-day totals table -->
+    <table class="table" style="margin: 8px 0 16px 0;">
+      <thead>
+        <tr>
+          <th>Data</th>
+          <th>Minuti</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for day, mins in daily_totals|dictsort %}
+        <tr>
+          <td>{{ day }}</td>
+          <td>{{ mins }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    <ul>
+      {% for action in actions %}
+      <div style="display: flex; gap: 10px; place-content: Center">
+        <p><span class="minititle"> Action:</span> {{action['action']}}</p>
+        <p><span class="minititle"> Start:</span> {{action['startDate']}}</p>
+        <p>
+          <span class="minititle"> Duration: </span>{{action['duration']}} min
+        </p>
+      </div>
+      <hr />
+      {% endfor %}
+    </ul>
+  </body>
+</html>
